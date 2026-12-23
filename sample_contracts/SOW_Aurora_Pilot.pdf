@@ -1,0 +1,64 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Aurora Pilot Statement of Work)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents <<
+/Length 518
+>>
+stream
+BT /F1 12 Tf 72 740 Td (STATEMENT OF WORK) Tj ET
+BT /F1 12 Tf 72 714 Td (This SOW describes the Aurora Pilot implementation project.) Tj ET
+BT /F1 12 Tf 72 688 Td (The statement of work includes deliverables, milestones and acceptance criteria.) Tj ET
+BT /F1 12 Tf 72 662 Td (Phase one covers discovery and solution design.) Tj ET
+BT /F1 12 Tf 72 636 Td (Phase two covers implementation, testing and deployment.) Tj ET
+BT /F1 12 Tf 72 610 Td (The project schedule and completion requirements are included below.) Tj ET
+endstream
+>>
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000015 00000 n 
+0000000094 00000 n 
+0000000153 00000 n 
+0000000202 00000 n 
+trailer
+<<
+/Size 5
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+931
+%%EOF
