@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · SecureBase</title>
+  <style>
+    body { margin: 0; padding: 3rem 1rem; font: 1rem system-ui, sans-serif; background: #f0f4fa; color: #192842; }
+    main { box-sizing: border-box; max-width: 28rem; margin: auto; padding: 2rem; background: white; border-radius: 1rem; }
+    label, input { display: block; }
+    input { box-sizing: border-box; width: 100%; padding: .55rem; margin-top: .3rem; }
+    button { padding: .65rem 1rem; background: #2454a6; color: white; border: 0; border-radius: .45rem; font: inherit; }
+    .errorlist { color: #992c30; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sign in to SecureBase</h1>
+    <form method="post">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <input type="hidden" name="next" value="{{ next }}">
+      <button type="submit">Sign in</button>
+    </form>
+  </main>
+</body>
+</html>

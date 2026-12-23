@@ -1,0 +1,282 @@
+{
+  "NDA": [
+    "non disclosure agreement",
+    "non-disclosure agreement",
+    "confidential information",
+    "receiving party",
+    "disclosing party",
+    "confidentiality obligations",
+    "non disclosure obligations"
+  ],
+  "MSA": [
+    "master service agreement",
+    "service provider",
+    "customer",
+    "services",
+    "statement of work",
+    "commercial terms"
+  ],
+  "SOW": [
+    "statement of work",
+    "deliverables",
+    "acceptance criteria",
+    "scope of work",
+    "implementation plan",
+    "project milestones"
+  ],
+  "EMPLOYMENT_AGREEMENT": [
+    "employment agreement",
+    "at-will employment",
+    "at will employment",
+    "employee",
+    "job title",
+    "salary",
+    "compensation"
+  ],
+  "INDEPENDENT_CONTRACTOR_AGREEMENT": [
+    "independent contractor",
+    "work product",
+    "deliverables",
+    "non compete",
+    "services rendered"
+  ],
+  "CONSULTING_AGREEMENT": [
+    "consulting services",
+    "consultant",
+    "deliverables",
+    "professional services",
+    "engagement",
+    "scope of work"
+  ],
+  "DATA_PROCESSING_AGREEMENT": [
+    "data processing agreement",
+    "processor",
+    "controller",
+    "personal data",
+    "data subject",
+    "security obligations"
+  ],
+  "LICENSE_AGREEMENT": [
+    "license agreement",
+    "licensed software",
+    "grant of license",
+    "intellectual property",
+    "royalty",
+    "patent"
+  ],
+  "LEASE_AGREEMENT": [
+    "lease agreement",
+    "lease term",
+    "premises",
+    "rent",
+    "tenant",
+    "landlord"
+  ],
+  "SUBCONTRACTOR_AGREEMENT": [
+    "subcontractor",
+    "subcontracted services",
+    "independent contractor",
+    "work product",
+    "project manager"
+  ],
+  "PURCHASE_ORDER": [
+    "purchase order",
+    "supplier",
+    "delivery date",
+    "unit price",
+    "order quantity",
+    "shipping terms"
+  ],
+  "SERVICE_ORDER": [
+    "service order",
+    "work order",
+    "service request",
+    "project manager",
+    "scheduled services",
+    "service fees"
+  ],
+  "STATEMENT_OF_WORK": [
+    "statement of work",
+    "deliverables",
+    "acceptance criteria",
+    "milestones",
+    "project timeline",
+    "implementation schedule"
+  ],
+  "MASTER_SERVICES_AGREEMENT": [
+    "master services agreement",
+    "services provider",
+    "customer",
+    "service levels",
+    "support obligations",
+    "commercial terms"
+  ],
+  "NON_DISCLOSURE_AGREEMENT": [
+    "non disclosure agreement",
+    "confidential information",
+    "receiving party",
+    "disclosing party",
+    "trade secrets",
+    "confidentiality obligations"
+  ],
+  "PARTNERSHIP_AGREEMENT": [
+    "partnership agreement",
+    "partners",
+    "partnership interests",
+    "capital contributions",
+    "profit sharing",
+    "decision making"
+  ],
+  "OPERATING_AGREEMENT": [
+    "operating agreement",
+    "member",
+    "manager",
+    "company",
+    "limited liability company",
+    "ownership percentages"
+  ],
+  "CONFIDENTIALITY_AGREEMENT": [
+    "confidentiality agreement",
+    "confidential information",
+    "non disclosure",
+    "proprietary information",
+    "use restrictions",
+    "return of materials"
+  ],
+  "LIMITED_PARTNERSHIP_AGREEMENT": [
+    "limited partnership agreement",
+    "limited partner",
+    "general partner",
+    "capital contribution",
+    "partnership interests",
+    "distribution of profits"
+  ],
+  "SHAREHOLDERS_AGREEMENT": [
+    "shareholders agreement",
+    "shareholder",
+    "stock",
+    "voting rights",
+    "share transfer",
+    "capital structure"
+  ],
+  "JOINT_VENTURE_AGREEMENT": [
+    "joint venture agreement",
+    "joint venture",
+    "venture participants",
+    "project company",
+    "equity split",
+    "governance"
+  ],
+  "LETTER_OF_INTENT": [
+    "letter of intent",
+    "intention to negotiate",
+    "non binding",
+    "term sheet",
+    "preliminary understanding",
+    "proposed transaction"
+  ],
+  "TERMS_OF_SERVICE": [
+    "terms of service",
+    "acceptable use",
+    "user account",
+    "service availability",
+    "liability limitations",
+    "termination rights"
+  ],
+  "PRIVACY_POLICY": [
+    "privacy policy",
+    "personal data",
+    "data processing",
+    "cookies",
+    "consent",
+    "data retention"
+  ],
+  "SALES_AGREEMENT": [
+    "sales agreement",
+    "goods",
+    "purchase price",
+    "delivery",
+    "warranties",
+    "payment terms"
+  ],
+  "DISTRIBUTION_AGREEMENT": [
+    "distribution agreement",
+    "distributor",
+    "territory",
+    "exclusive distribution",
+    "marketing support",
+    "sales targets"
+  ],
+  "SUPPLY_AGREEMENT": [
+    "supply agreement",
+    "supply of goods",
+    "raw materials",
+    "delivery schedule",
+    "quality requirements",
+    "price adjustments"
+  ],
+  "FRANCHISE_AGREEMENT": [
+    "franchise agreement",
+    "franchisee",
+    "franchise fee",
+    "territory rights",
+    "brand standards",
+    "training requirements"
+  ],
+  "INDEMNITY_AGREEMENT": [
+    "indemnity agreement",
+    "indemnify",
+    "indemnification",
+    "claims",
+    "liability",
+    "losses"
+  ],
+  "SECURITY_AGREEMENT": [
+    "security agreement",
+    "security interest",
+    "collateral",
+    "debtor",
+    "secured party",
+    "loan documents"
+  ],
+  "LOAN_AGREEMENT": [
+    "loan agreement",
+    "principal",
+    "interest rate",
+    "repayment schedule",
+    "borrower",
+    "lender"
+  ],
+  "MEMORANDUM_OF_UNDERSTANDING": [
+    "memorandum of understanding",
+    "mou",
+    "understandings",
+    "cooperation",
+    "mutual understanding",
+    "framework"
+  ],
+  "RESEARCH_AND_DEVELOPMENT_AGREEMENT": [
+    "research and development agreement",
+    "r and d",
+    "development services",
+    "research activities",
+    "background ip",
+    "foreground ip"
+  ],
+  "SOFTWARE_AS_A_SERVICE_AGREEMENT": [
+    "software as a service agreement",
+    "saas agreement",
+    "subscription",
+    "service levels",
+    "user data",
+    "hosting services"
+  ],
+  "BUYSELL_AGREEMENT": [
+    "buy sell agreement",
+    "buy-sell agreement",
+    "stock purchase",
+    "ownership interest",
+    "valuation",
+    "transfer restrictions"
+  ]
+}
